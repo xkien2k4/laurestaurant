@@ -1,0 +1,6 @@
+{
+  "name": "LauRestaurant",
+  "description": "Hệ thống quản lý nhà hàng lẩu toàn diện cho Admin, Nhân viên và Đầu bếp",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
